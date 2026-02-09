@@ -1,0 +1,87 @@
+{
+    "misp": {
+        "scarfponcho.com": {
+            "found": true,
+            "event_id": "4521",
+            "event_info": "APT28 Campaign — Fancy Bear Phishing Infrastructure (Feb 2025)",
+            "threat_level": "high",
+            "tags": ["apt28", "fancy-bear", "tlp:amber", "phishing", "C2"],
+            "related_iocs": [
+                "46.8.9.205",
+                "scarfponcho.com",
+                "wintercoat-update.com",
+                "185.220.101.44"
+            ],
+            "first_seen": "2025-01-28",
+            "last_seen": "2025-02-08"
+        },
+        "46.8.9.205": {
+            "found": true,
+            "event_id": "4521",
+            "event_info": "APT28 Campaign — Fancy Bear Phishing Infrastructure (Feb 2025)",
+            "threat_level": "high",
+            "tags": ["apt28", "C2-server", "tlp:amber"],
+            "country": "Russia",
+            "asn": "AS48287",
+            "first_seen": "2025-01-15"
+        },
+        "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855": {
+            "found": false,
+            "note": "SHA256 of empty file — this is suspicious by itself"
+        }
+    },
+
+    "geoip": {
+        "46.8.9.205": {
+            "country": "Russia",
+            "city": "Moscow",
+            "asn": "AS48287",
+            "org": "Selectel Ltd"
+        },
+        "10.1.4.87": {
+            "country": "internal",
+            "note": "Private IP — internal network"
+        }
+    },
+
+    "wazuh_history": {
+        "WINS-D19": {
+            "alerts_last_7_days": 3,
+            "alert_types": ["Sysmon Event ID 3 - Network connection", "Windows audit failure"],
+            "note": "Low alert volume — this is not a noisy host"
+        },
+        "LISAWALKER": {
+            "alerts_last_7_days": 1,
+            "alert_types": ["Windows logon success from unusual source"],
+            "note": "Very low alert volume — not a noisy user"
+        },
+        "scarfponcho.com": {
+            "dns_resolutions_last_7_days": 0,
+            "note": "Never seen before in environment — first resolution"
+        }
+    },
+
+    "active_directory": {
+        "LISAWALKER": {
+            "full_name": "Lisa Walker",
+            "department": "Finance",
+            "title": "Senior Financial Analyst",
+            "is_admin": false,
+            "groups": ["Domain Users", "Finance-Team", "VPN-Users"],
+            "last_password_change": "2025-01-10",
+            "account_created": "2021-03-15",
+            "manager": "RJOHNSON"
+        }
+    },
+
+    "asset_inventory": {
+        "WINS-D19": {
+            "os": "Windows 11 Enterprise 23H2",
+            "criticality": "MEDIUM",
+            "department": "Finance",
+            "owner": "LISAWALKER",
+            "type": "Workstation",
+            "last_patched": "2025-02-01"
+        }
+    }
+}

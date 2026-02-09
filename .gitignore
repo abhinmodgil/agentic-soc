@@ -1,0 +1,16 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+outputs/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+models/
+*.log
+*.egg-info/
+dist/
+build/

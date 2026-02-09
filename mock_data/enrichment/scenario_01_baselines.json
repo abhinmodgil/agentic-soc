@@ -1,0 +1,24 @@
+{
+    "user_baselines": {
+        "LISAWALKER": {
+            "normal_login_hours": "08:30 - 18:00 IST (Mon-Fri)",
+            "normal_source_ips": ["10.1.4.0/24", "10.1.5.0/24"],
+            "normal_hosts": ["WINS-D19", "FILE-SRV-02"],
+            "avg_failed_logins_per_week": 1.2,
+            "normal_processes": ["excel.exe", "outlook.exe", "chrome.exe", "teams.exe", "explorer.exe", "notepad.exe"],
+            "has_ever_used_powershell": false,
+            "typical_working_pattern": "Regular office hours user, Finance department, no admin privileges, never uses command-line tools",
+            "risk_note": "Standard user — PowerShell execution would be HIGHLY anomalous"
+        }
+    },
+    "host_baselines": {
+        "WINS-D19": {
+            "normal_processes": ["explorer.exe", "svchost.exe", "csrss.exe", "excel.exe", "outlook.exe", "chrome.exe", "teams.exe", "SearchUI.exe", "MsMpEng.exe"],
+            "normal_network_connections": ["10.1.0.0/16 (internal)", "13.107.0.0/16 (Microsoft)", "142.250.0.0/16 (Google)"],
+            "normal_users": ["LISAWALKER"],
+            "avg_alerts_per_day": 0.4,
+            "powershell_usage_30_days": 0,
+            "risk_note": "Finance workstation — zero PowerShell history. Any PowerShell execution is anomalous."
+        }
+    }
+}
